@@ -1,0 +1,9 @@
+*.pyc 
+__pycache__/
+.venv/
+.env
+.vscode/
+.ruff_cache/
+.DS_Store
+Thumbs.db
+data/raw/

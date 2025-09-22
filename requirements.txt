@@ -1,0 +1,8 @@
+pandas>=2.2.2
+requests>=2.32.0
+python-dotenv>=1.0.1
+urllib3>=2.2.0
+
+# Dev tools (recommended for the rubric, but optional at runtime)
+black>=24.3.0
+ruff>=0.5.0

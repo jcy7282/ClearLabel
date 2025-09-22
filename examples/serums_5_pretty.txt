@@ -1,0 +1,16 @@
+Filter → 379 / 8,494 products (Skincare | Treatments | Serum | brand=* | allowed=['Skincare', 'Hair'] | exclude=none)
+Processing only first 5 products due to --max-products.
+Products [████████████████████████] 5/5  |  AI [no-AI]                        Products [████████████████████████] 5/5  |  AI [no-AI]                        Products [████████████████████████] 5/5  |  AI [no-AI]                        Products [████████████████████████] 5/5  |  AI [no-AI]                        Products [████████████████████████] 5/5  |  AI [no-AI]                        
+✅ Wrote data/enriched/products_enriched.csv
+AI enabled: True  |  AI cap: 5
+Products [████────────────────────] 1/5  |  AI [████────────────────────] 1/5Products [█████████───────────────] 2/5  |  AI [█████████───────────────] 2/5Products [██████████████──────────] 3/5  |  AI [██████████████──────────] 3/5Products [███████████████████─────] 4/5  |  AI [███████████████████─────] 4/5Products [████████████████████████] 5/5  |  AI [████████████████████████] 5/5
+✅ Wrote data/enriched/products_enriched_with_ai.csv
+AI calls made: 5
+
+product_name                               | brand_name           | claims_normalized              | benefits_summary                         | alignment_score  | ai_verdict                 | ai_rationale                                                      
+-------------------------------------------+----------------------+--------------------------------+------------------------------------------+------------------+----------------------------+-------------------------------------------------------------------
+GENIUS Liquid Collagen Serum               | Algenist             | skin-conditioning              | antioxidant, brightening, fragrance,...  | 0.57             | Partial alignment          | Brand claims skin-conditioning, which is verified, but omits...   
+GENIUS Ultimate Anti-Aging Vitamin C+...   | Algenist             | skin-conditioning              | antioxidant, brightening, fragrance,...  | 1.0              | Perfect match              | Brand claim 'skin-conditioning' is fully supported by verified... 
+Blue Algae Vitamin C Skinclarity...        | Algenist             | antioxidant, brightening       | antioxidant, brightening, hydrating,...  | 1.0              | Perfect alignment          | Brand claims match verified antioxidant and brightening...        
+POWER Recharging Night Pressed Serum       | Algenist             |                                | antioxidant, fragrance, hydrating,...    | 0.8              | Good alignment             | Antioxidant, hydrating, and skin-conditioning benefits strongly...
+AA (Alguronic Acid) Barrier Serum          | Algenist             | skin-conditioning              | antioxidant, brightening, hydrating,...  | 1.0              | Perfect match              | Brand claim is fully supported by verified benefits, including... 
